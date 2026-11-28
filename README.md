@@ -25,6 +25,7 @@ Our framework enables strict reproduction of environments at any specific point 
 | [`services/`](./services) | Backend service for date-filtered PyPI servers (`pypi-timemachine`). |
 | [`benchmark/`](./benchmark) | Scripts for the automated data construction pipeline. |
 | [`agents/`](./agents) | Implementation of baseline agents and evaluation metrics. |
+| [`harbor_parity/`](./harbor_parity) | (This fork) Reproduction of the Harbor adapter parity experiments on the original side. |
 
 ### Dataset
 
