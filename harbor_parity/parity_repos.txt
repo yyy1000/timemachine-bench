@@ -1,0 +1,10 @@
+demorest/sdmpy
+exa-analytics/exa
+joway/lemon
+MycroftAI/mycroft-messagebus-client
+serioeseGmbH/hackwork-gayson
+sfneal/PillowImage
+behance/chamberlain
+scrapedia/scrapy-httpcache
+uma-pi1/kge
+LedgerHQ/marshmallow_dataclass
